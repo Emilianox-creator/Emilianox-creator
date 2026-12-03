@@ -1,82 +1,194 @@
-# Hi, I'm Emiliano Loera 👋
+ <div align="center">
 
-### Intelligent Computer Engineering Student | Full-Stack & Backend Developer | Competitive Programmer
+# EMILIANO LOERA
 
-I'm a student of **Intelligent Computer Engineering** (Computer Science & AI) at the **Universidad Autónoma de Aguascalientes (UAA)**. I build real software with **serverless cloud architectures, AI agents, and real-time web apps**, and I train my problem-solving through **competitive programming**.
+### AI ENGINEERING · SOFTWARE DEVELOPMENT · PROBLEM SOLVING
 
-I'm looking for **junior backend / full-stack developer and IT internship opportunities**.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+software+that+solves+real+problems.;Engineering+scalable+backend+systems.;Exploring+AI%2C+Cloud+%26+Distributed+Systems.;Competitive+Programming+%7C+C%2B%2B)](https://git.io/typing-svg)
 
----
+<br/>
 
-## Featured Projects
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/urz%C3%BAa-loera-iv%C3%A1n-emiliano-a5a10b43a)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ivanurzualoera@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/)
 
-### 🤖 Appointment Assistant: AI WhatsApp booking system for barbershops
+<br/>
 
-An AI assistant that lets customers **book, reschedule, and cancel appointments by chatting naturally on WhatsApp**, with no app and no manual scheduling.
+*Engineering ideas into working software.*
 
-* **Serverless, event-driven backend** on AWS: API Gateway, 6 Lambda functions, SQS with a dead-letter queue, and DynamoDB
-* **Google Gemini agent with function calling**: 5 tools (availability, create, edit, cancel, list) that validate every action server-side and require explicit customer confirmation
-* **Security built in**: HMAC-SHA256 webhook verification, input/output guardrails against prompt injection, duplicate-message detection, and rate limits of 20 messages/hour and 80/day per phone number
-* **Calendar sync** so the owner always sees upcoming bookings
-
-`TypeScript` `AWS Lambda` `API Gateway` `SQS` `DynamoDB` `Gemini API` `WhatsApp Business API`
-
-### 🎵 Hitsterhoot: real-time multiplayer music trivia
-
-A party game where players **guess the release year of songs** from their phones while a shared host screen plays the music.
-
-* **Join with a 4-digit room code**, with no accounts and no installs, from any phone browser
-* **Real-time gameplay over WebSockets** with separate host and player interfaces, in games of 3 to 15 rounds
-* **Fair scoring done server-side** (1,000 points minus 50 per year of error); song title, artist, and year stay hidden from players until the round ends
-* **Randomized songs with audio previews** via the iTunes Search API, filtering out compilations, karaoke, tribute versions, and repeats
-
-`Node.js` `Express` `WebSockets` `JavaScript` `iTunes Search API`
+</div>
 
 ---
 
-## Technologies & Tools
+## `01` — ABOUT ME
 
-### Languages
+I'm an **AI Engineering student at Universidad Autónoma de Aguascalientes (UAA)**, interested in the intersection of Computer Science, Software Engineering, and Artificial Intelligence.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,javascript,typescript" />
-</p>
+I enjoy building real-world applications, designing backend architectures, exploring cloud infrastructure, and understanding how intelligent systems work under the hood.
 
-### Backend & Web
+Beyond software development, I'm actively involved in **competitive programming**, both as a competitor and as an instructor in my university's programming club.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,react,html,css" />
-</p>
+**What drives my work:**
 
-### Databases, Cloud & Tools
+- **Software Engineering:** Building maintainable applications, APIs, and scalable backend systems.
+- **Cloud & Infrastructure:** Exploring AWS, serverless computing, event-driven architectures, and distributed systems.
+- **Artificial Intelligence:** Developing AI-powered applications using LLMs, agents, and tool calling.
+- **Computer Science:** Strengthening my foundations in algorithms, data structures, and problem-solving.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,dynamodb,aws,gcp,git,github,vscode" />
-</p>
+Currently looking for opportunities in **Backend Development, Cloud Engineering, and Software/AI Engineering internships.**
 
 ---
 
-## Competitive Programming & Teaching
+## `02` — SELECTED PROJECTS
 
-* 🏆 Competed in the **ANIEI National Programming Contest 2026**, held online in alliance with ICPC México, with team **Compiladores Anónimos**
-* 👨‍🏫 **Instructor** in my university's competitive programming club, teaching students from other groups
-* ⚡ I practice mainly in **C++**
+<div align="center">
+
+### FEATURED ENGINEERING WORK
+
+</div>
+
+### 01. Appointment Assistant
+
+**AI-powered WhatsApp appointment management system**
+
+An AI assistant that enables customers to book, reschedule, and cancel appointments through natural conversations on WhatsApp.
+
+| Architecture | Implementation |
+|:--|:--|
+| Backend | AWS Lambda · API Gateway |
+| Messaging | SQS · Dead Letter Queue |
+| Database | DynamoDB |
+| AI | Google Gemini · Function Calling |
+| Integration | WhatsApp Business API |
+
+**Engineering highlights**
+
+- Serverless, event-driven architecture using six Lambda functions.
+- AI agent with five tools for appointment management.
+- Server-side validation and explicit customer confirmation before executing actions.
+- HMAC-SHA256 webhook verification and duplicate-message protection.
+- Input/output guardrails, rate limiting, and calendar synchronization.
+
+`AWS` `TypeScript` `Node.js` `DynamoDB` `SQS` `Gemini API`
+
+<sub>Repository: Private</sub>
 
 ---
 
-## Current Focus
+### 02. Hitsterhoot
 
-* Deepening **Data Structures, Algorithms, Object-Oriented Programming, and Design Patterns**
-* Building **scalable backend systems and cloud-native applications** on AWS
-* Learning to build **AI-powered applications** (LLM agents, tool calling) and **Python APIs with FastAPI**
+**Real-time multiplayer music trivia game**
 
-**University → Personal Projects → Competitive Programming → Self-Learning**
+A browser-based multiplayer game where players compete to identify the release year of songs while a shared host screen controls the experience.
+
+**Engineering highlights**
+
+- Room-based multiplayer sessions using four-digit access codes.
+- Real-time communication through WebSockets.
+- Separate host and player interfaces.
+- Server-side scoring and validation to prevent manipulation.
+- Dynamic song selection and audio previews through the iTunes Search API.
+
+`JavaScript` `Node.js` `Express` `WebSockets` `REST APIs`
 
 ---
 
-## Contact
+## `03` — TECHNOLOGY STACK
 
-I'm happy to connect with developers, students, and teams working on **software development and AI**.
+<div align="center">
 
-* 💼 [LinkedIn](https://www.linkedin.com/in/urz%C3%BAa-loera-iv%C3%A1n-emiliano-a5a10b43a)
-* 📧 [ivanurzualoera@gmail.com](mailto:ivanurzualoera@gmail.com)
+### LANGUAGES
+
+<img src="https://skillicons.dev/icons?i=cpp,c,python,javascript,typescript" />
+
+### BACKEND & DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,react,html,css" />
+
+### DATABASES & CLOUD
+
+<img src="https://skillicons.dev/icons?i=postgres,dynamodb,aws,gcp" />
+
+### TOOLS & ENVIRONMENT
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+
+</div>
+
+**Areas of interest**
+
+| Domain | Technologies & Concepts |
+|:--|:--|
+| Backend Engineering | Node.js, Express, FastAPI, REST APIs |
+| Cloud Computing | AWS, Lambda, API Gateway, SQS |
+| Databases | PostgreSQL, DynamoDB |
+| Artificial Intelligence | LLMs, AI Agents, Function Calling |
+| Computer Science | Data Structures, Algorithms, OOP, Design Patterns |
+| Development | Git, GitHub, VS Code |
+
+---
+
+## `04` — COMPETITIVE PROGRAMMING
+
+I believe strong software engineers need strong problem-solving foundations.
+
+Competitive programming is one of the ways I continuously develop mine.
+
+<div align="center">
+
+**ANIEI NATIONAL PROGRAMMING CONTEST 2026**
+
+🏆 Competitor · Team **Compiladores Anónimos**
+
+Held online in collaboration with ICPC México.
+
+<br/>
+
+**UNIVERSITY COMPETITIVE PROGRAMMING CLUB**
+
+Instructor · Teaching and helping other university students develop their algorithmic problem-solving skills.
+
+</div>
+
+**Primary language:** C++
+
+**Current areas of practice:**
+- Data Structures & Algorithms
+- Graph Theory and Graph Algorithms
+- Dynamic Programming
+- Problem-Solving Techniques
+- Algorithmic Complexity
+
+---
+
+## `05` — CURRENTLY EXPLORING
+
+My current learning priorities:
+
+- **Cloud Engineering:** AWS architecture, serverless systems, and cloud-native development.
+- **AI Engineering:** LLM applications, agentic workflows, model integration, and MLOps fundamentals.
+- **Backend Engineering:** API design, authentication, databases, and distributed systems.
+- **Computer Science:** Algorithms, competitive programming, software architecture, and design patterns.
+
+I'm particularly interested in the future of **AI infrastructure and intelligent software systems**.
+
+---
+
+## `06` — LET'S CONNECT
+
+<div align="center">
+
+Interested in software engineering, artificial intelligence, cloud infrastructure, or challenging technical projects?
+
+I'm always open to connecting with developers, engineers, and teams building interesting things.
+
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Emiliano_Loera-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/urz%C3%BAa-loera-iv%C3%A1n-emiliano-a5a10b43a)
+[![Gmail](https://img.shields.io/badge/Gmail-ivanurzualoera%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:ivanurzualoera@gmail.com)
+
+<br/>
+
+*Always learning. Always building. Always improving.*
+
+</div>
