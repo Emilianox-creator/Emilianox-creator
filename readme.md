@@ -111,7 +111,7 @@ A browser-based multiplayer game where players compete to identify the release y
 
 ### TOOLS & ENVIRONMENT
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
 
 </div>
 
