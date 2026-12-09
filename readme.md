@@ -60,6 +60,8 @@ An AI assistant that enables customers to book, reschedule, and cancel appointme
 | Database | DynamoDB |
 | AI | Google Gemini · Function Calling |
 | Integration | WhatsApp Business API |
+| Logs | CloudWatch |
+| Infra | CloudFormation |
 
 **Engineering highlights**
 
